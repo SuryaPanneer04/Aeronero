@@ -41,6 +41,8 @@ $installation_status = isset($_POST['installation_status']) ? trim($_POST['insta
 $condition_status = isset($_POST['condition_status']) ? trim($_POST['condition_status']) : 'Working';
 $visits_completed = isset($_POST['visits_completed']) ? intval($_POST['visits_completed']) : 0;
 $next_visit_planned = !empty($_POST['next_visit_planned']) ? $_POST['next_visit_planned'] : NULL;
+$contact_email = !empty($_POST['contact_email']) ? $_POST['contact_email'] : NULL;
+$contact_person = !empty($_POST['contact_person']) ? $_POST['contact_person'] : NULL;
 $assigned_team = isset($_POST['assigned_team']) ? trim($_POST['assigned_team']) : '';
 $remarks = isset($_POST['remarks']) ? trim($_POST['remarks']) : '';
 
@@ -53,7 +55,7 @@ if (!empty($_FILES['impact_report']['name'])) {
     $impact_report_file = time() . "_impact_" . preg_replace("/[^a-zA-Z0-9._-]/", "_", basename($_FILES['impact_report']['name']));
     move_uploaded_file($_FILES['impact_report']['tmp_name'], $upload_dir . $impact_report_file);
     
-    $stmt = $con->prepare("UPDATE z_csr SET project_id = ?, project_name = ?, installation_status = ?, condition_status = ?, impact_report = ?, visits_completed = ?, next_visit_planned = ?, assigned_team = ?, remarks = ?, updated_by = ? WHERE id = ?");
+    $stmt = $con->prepare("UPDATE z_csr SET project_id = ?, project_name = ?, installation_status = ?, condition_status = ?, impact_report = ?, visits_completed = ?, next_visit_planned = ?,contact_email = ?, contact_person = ?, assigned_team = ?, remarks = ?, updated_by = ? WHERE id = ?");
     $res = $stmt->execute([
         $final_project_id,
         $final_project_name,
@@ -62,13 +64,15 @@ if (!empty($_FILES['impact_report']['name'])) {
         $impact_report_file,
         $visits_completed,
         $next_visit_planned,
+        $contact_email,
+        $contact_person,
         $assigned_team,
         $remarks,
         $updated_by,
         $id
     ]);
 } else {
-    $stmt = $con->prepare("UPDATE z_csr SET project_id = ?, project_name = ?, installation_status = ?, condition_status = ?, visits_completed = ?, next_visit_planned = ?, assigned_team = ?, remarks = ?, updated_by = ? WHERE id = ?");
+    $stmt = $con->prepare("UPDATE z_csr SET project_id = ?, project_name = ?, installation_status = ?, condition_status = ?, visits_completed = ?, next_visit_planned = ?,contact_email = ?, contact_person = ?, assigned_team = ?, remarks = ?, updated_by = ? WHERE id = ?");
     $res = $stmt->execute([
         $final_project_id,
         $final_project_name,
@@ -76,6 +80,8 @@ if (!empty($_FILES['impact_report']['name'])) {
         $condition_status,
         $visits_completed,
         $next_visit_planned,
+        $contact_email,
+        $contact_person,
         $assigned_team,
         $remarks,
         $updated_by,

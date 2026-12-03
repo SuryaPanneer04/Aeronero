@@ -117,6 +117,35 @@ $service_team = $team_sql ? $team_sql->fetchAll(PDO::FETCH_ASSOC) : [];
                 </div>
             </div>
 
+            <!-- Contact Person and Email ID -->
+            <div class="row">
+
+                <!-- Contact Person (Optional) -->
+                <div class="col-sm-6">
+                    <div class="form-group">
+                        <label>Contact Person</label>
+                        <input type="text"
+                            class="form-control"
+                            name="contact_person"
+                            id="contact_person"
+                            placeholder="Enter contact person name">
+                    </div>
+                </div>
+
+                <!-- Email ID (Optional) -->
+                <div class="col-sm-6">
+                    <div class="form-group">
+                        <label>Email ID</label>
+                        <input type="email"
+                            class="form-control"
+                            name="contact_email"
+                            id="contact_email"
+                            placeholder="Enter contact person email">
+                    </div>
+                </div>
+
+            </div>
+
             <div class="row">
                 <div class="col-sm-12">
                     <div class="form-group">

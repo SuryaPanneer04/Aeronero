@@ -15,14 +15,16 @@ $userrole=$_SESSION['userrole'];
     <div class="card-body">
         <table class="table table-striped table-bordered table-hover display nowrap" id="example1" style="width:100%">
             <thead>
-                <th>Date</th>
                 <th>Grant Name</th>
-                <th>Project Applied</th>
-                <th>Applied by</th>
-                <th>Amount</th>
+                <th>Country</th>
+                <th>Start Date</th>
                 <th>Deadline</th>
-                <th>Result</th>
                 <th>Status</th>
+                <th>Remarks (Feedback)</th>
+                <th>Grant Amount</th>
+                <th>Contact Name</th>
+                <th>Contact No</th>
+                <th>Email</th>
                 <th>Tools</th>
             </thead>
             <tbody>
@@ -31,32 +33,38 @@ $userrole=$_SESSION['userrole'];
 
                 while($emp_res = $emp_sql->fetch(PDO::FETCH_ASSOC))
                 {
+                    $statusVal = strtolower(trim($emp_res['status'] ?? ''));
                 ?>
                     <tr>
-                        <td><?php echo $emp_res['date']; ?></td>
-                        <td><?php echo $emp_res['grant_name']; ?></td>
-                        <td><?php echo $emp_res['project_applied']; ?></td>
-                        <td><?php echo $emp_res['applied_by']; ?></td>
-                        <td><?php echo $emp_res['amount']; ?></td>
-                        <td><?php echo $emp_res['deadline']; ?></td>
-                        <td><?php echo $emp_res['result']; ?></td>
+                        <td><?php echo htmlspecialchars($emp_res['grant_name'] ?? '', ENT_QUOTES, 'UTF-8'); ?></td>
+                        <td><?php echo htmlspecialchars($emp_res['country'] ?? '', ENT_QUOTES, 'UTF-8'); ?></td>
+                        <td><?php echo htmlspecialchars($emp_res['start_date'] ?? '', ENT_QUOTES, 'UTF-8'); ?></td>
+                        <td><?php echo htmlspecialchars($emp_res['deadline'] ?? '', ENT_QUOTES, 'UTF-8'); ?></td>
 
                         <td>
                             <?php
-                            if($emp_res['status'] == 'completed') {
-                                echo '<span style="color:green;text-align:center;"><b>Completed</b></span>';
-                            } elseif($emp_res['status'] == 'processing') {
-                                echo '<span style="color:blue;text-align:center;"><b>Processing</b></span>';
+                            if($statusVal == 'submitted') {
+                                echo '<span style="color:green;text-align:center;"><b>Submitted</b></span>';
+                            } elseif($statusVal == 'not selected') {
+                                echo '<span style="color:red;text-align:center;"><b>Not Selected</b></span>';
+                            } elseif($statusVal == 'on process') {
+                                echo '<span style="color:#007bff;text-align:center;"><b>On Process</b></span>';
                             } else {
-                                echo '<span style="color:orange;text-align:center;"><b>Pending</b></span>';
+                                echo '<span style="color:orange;text-align:center;"><b>' . htmlspecialchars(ucwords($statusVal), ENT_QUOTES, 'UTF-8') . '</b></span>';
                             }
                             ?>
                         </td>
 
+                        <td><?php echo nl2br(htmlspecialchars($emp_res['remarks'] ?? '', ENT_QUOTES, 'UTF-8')); ?></td>
+                        <td><?php echo $emp_res['amount'] !== null && $emp_res['amount'] !== '' ? number_format((float)$emp_res['amount'], 2) : '0.00'; ?></td>
+                        <td><?php echo !empty($emp_res['contact_name']) ? htmlspecialchars($emp_res['contact_name'], ENT_QUOTES, 'UTF-8') : '-'; ?></td>
+                        <td><?php echo !empty($emp_res['contact_no']) ? htmlspecialchars($emp_res['contact_no'], ENT_QUOTES, 'UTF-8') : '-'; ?></td>
+                        <td><?php echo !empty($emp_res['email']) ? htmlspecialchars($emp_res['email'], ENT_QUOTES, 'UTF-8') : '-'; ?></td>
+
                         <td>
                             <button class="btn btn-success btn-sm edit btn-flat"
-                                data-id="<?php echo $emp_res['id']; ?>"
-                                onclick="grant_edit(<?php echo $emp_res['id']; ?>)">
+                                data-id="<?php echo (int)$emp_res['id']; ?>"
+                                onclick="grant_edit(<?php echo (int)$emp_res['id']; ?>)">
                                 <i class="fa fa-edit"></i> Edit
                             </button>
                         </td>
@@ -73,7 +81,7 @@ $userrole=$_SESSION['userrole'];
 $(document).ready(function() {
     $('#example1').DataTable({
         "scrollX": true,
-        "order": [[0, "desc"]]
+        "order": []
     });
 });
 </script>

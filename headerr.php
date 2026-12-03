@@ -3248,4 +3248,14 @@ try {
             }
         })
     }
+
+    function bespace_contact_details() {
+        $.ajax({
+            type: "POST",
+            url: "qvision/reports/bespace/bespace_contact_reports.php",
+            success: function(data) {
+                $("#main_content").html(data);
+            }
+        })
+    }
 </script>

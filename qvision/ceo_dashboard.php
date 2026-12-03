@@ -201,13 +201,13 @@ foreach ($csr_list as $c) {
 
 // From Grants Deadlines
 try {
-    $grants_stmt = $con->query("SELECT * FROM grants_master WHERE status != 'completed' AND deadline IS NOT NULL AND deadline != '0000-00-00'");
+    $grants_stmt = $con->query("SELECT * FROM grants_master WHERE status NOT IN ('submitted', 'not selected', 'completed') AND deadline IS NOT NULL AND deadline != '0000-00-00'");
     while ($g = $grants_stmt->fetch(PDO::FETCH_ASSOC)) {
         $diff = floor((strtotime($g['deadline']) - strtotime($today)) / 86400);
         $critical_radar[] = [
             'type' => 'Grant Due',
             'title' => 'Grant: ' . $g['grant_name'],
-            'assigned' => $g['applied_by'] ?? 'Management',
+            'assigned' => !empty($g['contact_name']) ? $g['contact_name'] : (!empty($g['country']) ? $g['country'] : 'Management'),
             'date' => $g['deadline'],
             'diff' => $diff,
             'action' => 'grants()'

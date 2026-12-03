@@ -32,6 +32,8 @@ if (!headers_sent() && session_status() == PHP_SESSION_NONE) {
                         <th>Impact Report ( Attach Report)</th>
                         <th>Visits Completed</th>
                         <th>Next Vist Planned</th>
+                        <th>Contact person</th>
+                        <th>Email id</th>
                         <th style="width: 8%;">Action</th>
                     </tr>
                 </thead>
@@ -179,6 +181,26 @@ if (!headers_sent() && session_status() == PHP_SESSION_NONE) {
                                 <span class="text-muted">-</span>
                             <?php endif; ?>
                         </td>
+
+
+                        <!-- Contact Person -->
+                        <td>
+                            <?php
+                            echo !empty($res['contact_person'])
+                                ? htmlspecialchars($res['contact_person'])
+                                : '<span class="text-muted">-</span>';
+                            ?>
+                        </td>
+
+                        <!-- Contact Email -->
+                        <td>
+                            <?php
+                            echo !empty($res['contact_email'])
+                                ? htmlspecialchars($res['contact_email'])
+                                : '<span class="text-muted">-</span>';
+                            ?>
+                        </td>
+
                         <td class="text-center">
                             <button class="btn btn-primary btn-sm" onclick="edit_csr(<?php echo $res['id']; ?>)" title="Edit CSR Record">
                                 <i class="fa fa-edit"></i> Edit

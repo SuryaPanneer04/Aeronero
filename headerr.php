@@ -58,7 +58,7 @@ try {
 }
 ?>
 <style>
-    .card{
+    .card {
         overflow-x: scroll
     }
     .sidebarr div {
@@ -69,36 +69,30 @@ try {
         box-shadow: 4px 0 15px rgba(0, 0, 0, 0.15) !important;
         border-right: 1px solid rgba(255, 255, 255, 0.1) !important;
     }
-
     .sidebarr ::-webkit-scrollbar,
     .sidebarr::-webkit-scrollbar {
         width: 6px !important;
         background-color: transparent !important;
     }
-
     .sidebarr ::-webkit-scrollbar-track,
     .sidebarr::-webkit-scrollbar-track {
         background: #009EE3 !important;
     }
-
     .sidebarr ::-webkit-scrollbar-thumb,
     .sidebarr::-webkit-scrollbar-thumb {
         background: #ffffff !important;
         border-radius: 10px !important;
     }
-
     .sidebarr ul {
         list-style: none !important;
         padding: 0 !important;
         margin: 0 !important;
     }
-
     .sidebarr li {
         padding: 0 !important;
         margin: 0 !important;
         border: none !important;
     }
-
     .sidebarr a {
         padding: 2px 10px !important;
         color: #ffffff !important;
@@ -110,14 +104,12 @@ try {
         transition: all 0.3s ease !important;
         box-sizing: border-box !important;
     }
-
     .sidebarr a:hover {
         background-color: rgba(255, 255, 255, 0.15) !important;
         color: #FBC710 !important;
         padding-left: 16px !important;
         border-left: 4px solid #FBC710 !important;
     }
-
     .header-menu {
         display: flex !important;
         justify-content: center;
@@ -129,16 +121,13 @@ try {
         max-height: 40px !important;
         overflow: hidden !important;
     }
-
     .menu-item {
         margin-right: 5px;
         position: static;
     }
-
     .menu-item:last-child {
         margin-right: 0;
     }
-
     .menu-item a,
     .menu-title {
         color: white;
@@ -148,13 +137,11 @@ try {
         border-radius: 4px;
         transition: all 0.3s ease;
     }
-
     .menu-item a:hover,
     .menu-title:hover {
         color: #FBC710 !important;
         background-color: rgba(255, 255, 255, 0.15) !important;
     }
-
     .menu-title.active {
         background-color: transparent !important;
         color: #FBC710 !important;
@@ -162,28 +149,23 @@ try {
         transform: scale(1.05);
         display: inline-block;
     }
-
     .submenu.active-submenu {
         background-color: transparent !important;
         color: #FBC710 !important;
         text-shadow: 0 0 8px rgba(251, 199, 16, 0.6);
         display: block;
     }
-
     .submenu:hover {
         background-color: rgba(255, 255, 255, 0.05) !important;
         color: #FBC710 !important;
         text-shadow: 0 0 8px rgba(251, 199, 16, 0.6);
     }
-
     .submenu {
         color: white !important;
     }
-
     .navv {
         list-style-type: none;
     }
-
     .premium-profile-card {
         position: absolute;
         top: 80px;
@@ -205,41 +187,33 @@ try {
         flex-direction: column;
         height: auto;
     }
-
     .premium-profile-card.show-card {
         opacity: 1;
         visibility: visible;
         transform: translateY(0);
     }
-
     @keyframes ultraSlowBreatheNormal {
         0% {
             transform: scale(1);
         }
-
         50% {
             transform: scale(1.10);
         }
-
         100% {
             transform: scale(1);
         }
     }
-
     @keyframes ultraSlowBreatheFlipped {
         0% {
             transform: scaleX(-1) scale(1);
         }
-
         50% {
             transform: scaleX(-1) scale(1.10);
         }
-
         100% {
             transform: scaleX(-1) scale(1);
         }
     }
-
     .premium-header-bg {
         padding: 25px 40px 30px 40px;
         position: relative;
@@ -248,7 +222,6 @@ try {
         background-color: #006b99;
         flex-shrink: 0;
     }
-
     .premium-header-bg::before {
         content: "";
         position: absolute;
@@ -262,7 +235,6 @@ try {
         z-index: 0;
         animation: ultraSlowBreatheNormal 18s ease-in-out infinite;
     }
-
     .premium-header-content {
         display: flex;
         align-items: center;
@@ -270,7 +242,6 @@ try {
         position: relative;
         z-index: 2;
     }
-
     .premium-close-btn {
         position: absolute;
         top: 10px;
@@ -282,11 +253,9 @@ try {
         transition: 0.2s;
         z-index: 3;
     }
-
     .premium-close-btn:hover {
         color: #ffffff;
     }
-
     .premium-avatar {
         width: 65px;
         height: 65px;
@@ -302,13 +271,11 @@ try {
         box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
         flex-shrink: 0;
     }
-
     .premium-header-text {
         display: flex;
         flex-direction: column;
         gap: 2px;
     }
-
     .premium-user-title-white {
         color: #ffffff;
         font-size: 17px;
@@ -317,21 +284,18 @@ try {
         margin-bottom: 3px;
         text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9);
     }
-
     .premium-user-role-white {
         color: #FBC710;
         font-size: 14px;
         font-weight: 600;
         text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.9);
     }
-
     .premium-user-dept-white {
         color: #ffffff;
         font-size: 13px;
         font-weight: 500;
         text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.9);
     }
-
     .premium-subtitle {
         color: #e0f2fe;
         font-size: 11px;
@@ -340,30 +304,24 @@ try {
         letter-spacing: 0.5px;
         text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.9);
     }
-
     .premium-body-section {
         padding: 15px 25px 5px 25px;
         overflow: hidden;
         flex: 1;
     }
-
     .premium-body-section::-webkit-scrollbar {
         width: 6px;
     }
-
     .premium-body-section::-webkit-scrollbar-track {
         background: transparent;
     }
-
     .premium-body-section::-webkit-scrollbar-thumb {
         background: #cbd5e1;
         border-radius: 10px;
     }
-
     .premium-body-section::-webkit-scrollbar-thumb:hover {
         background: #94a3b8;
     }
-
     .premium-list-item {
         display: flex;
         align-items: center;
@@ -371,29 +329,24 @@ try {
         font-size: 13px;
         border-bottom: 1px solid #f1f5f9;
     }
-
     .premium-list-item:last-child {
         border-bottom: none;
     }
-
     .premium-icon {
         color: #475569;
         width: 26px;
         font-size: 15px;
     }
-
     .premium-label {
         color: #64748b;
         width: 160px;
         font-weight: 500;
     }
-
     .premium-value {
         color: #0f172a;
         font-weight: 600;
         flex: 1;
     }
-
     .premium-footer-section {
         display: flex;
         justify-content: space-between;
@@ -406,7 +359,6 @@ try {
         background: #f8fafc;
         flex-shrink: 0;
     }
-
     .premium-footer-section::before {
         content: "";
         position: absolute;
@@ -421,20 +373,17 @@ try {
         z-index: 0;
         animation: ultraSlowBreatheFlipped 18s ease-in-out infinite;
     }
-
     .premium-motto,
     .premium-logo {
         position: relative;
         z-index: 2;
     }
-
     .premium-motto {
         font-family: 'Brush Script MT', 'Comic Sans MS', cursive;
         color: #64748b;
         font-size: 19px;
         text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.7);
     }
-
     .premium-logo img {
         height: 90px;
         width: auto;
@@ -638,9 +587,37 @@ try {
 </div>
 <div class="header-menu">
     <?php
+    // $userrole = $_SESSION['userrole'];
+    // $mobMenus = [];   // mobile menu ku same data
+    // $sql = $con->query("SELECT zmsm.id,zmsm.menu_name,zmsm.call_method FROM z_masters_menu zmsm join z_role_detail zrd on zrd.menu_id=zmsm.id WHERE zrd.code='$userrole'  and zrd.view_only='1' AND zrd.edit_only='1' AND zrd.all_only='1'group by menu_name ORDER BY zmsm.id");
+    // while ($row = $sql->fetch(PDO::FETCH_ASSOC)) {
     $userrole = $_SESSION['userrole'];
-    $mobMenus = [];   // mobile menu ku same data
-    $sql = $con->query("SELECT zmsm.id,zmsm.menu_name,zmsm.call_method FROM z_masters_menu zmsm join z_role_detail zrd on zrd.menu_id=zmsm.id WHERE zrd.code='$userrole'  and zrd.view_only='1' AND zrd.edit_only='1' AND zrd.all_only='1'group by menu_name ORDER BY zmsm.id");
+    $mobMenus = [];
+    // User ku custom menu access irukka?
+    $cm = $con->prepare("SELECT user_id, custom_menu FROM z_user_master WHERE user_name = ? LIMIT 1");
+    $cm->execute([$_SESSION['username']]);
+    $urow = $cm->fetch(PDO::FETCH_ASSOC);
+    if ($urow && $urow['custom_menu'] == 1) {
+        $sql = $con->prepare("
+        SELECT zmsm.id, zmsm.menu_name, zmsm.call_method
+        FROM z_masters_menu zmsm
+        JOIN z_user_role_detail zurd ON zurd.menu_id = zmsm.id
+        WHERE zurd.user_id = ?
+          AND zurd.view_only = '1' AND zurd.edit_only = '1' AND zurd.all_only = '1'
+        GROUP BY zmsm.id, zmsm.menu_name, zmsm.call_method
+        ORDER BY zmsm.id");
+        $sql->execute([$urow['user_id']]);
+    } else {
+        $sql = $con->prepare("
+        SELECT zmsm.id, zmsm.menu_name, zmsm.call_method
+        FROM z_masters_menu zmsm
+        JOIN z_role_detail zrd ON zrd.menu_id = zmsm.id
+        WHERE zrd.code = ?
+          AND zrd.view_only = '1' AND zrd.edit_only = '1' AND zrd.all_only = '1'
+        GROUP BY zmsm.id, zmsm.menu_name, zmsm.call_method
+        ORDER BY zmsm.id");
+        $sql->execute([$userrole]);
+    }
     while ($row = $sql->fetch(PDO::FETCH_ASSOC)) {
         $menuid = $row['id'];
         $mobMenus[] = $row;
@@ -675,7 +652,6 @@ try {
         padding: 0;
         margin: 0;
     }
-
     .sidebarr {
         display: none;
         width: 240px;
@@ -687,7 +663,6 @@ try {
         z-index: 1000;
         box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
     }
-
     .nav-item .nav-link.submenu {
         padding: 12px 16px !important;
         display: block !important;
@@ -700,7 +675,6 @@ try {
         transition: all 0.3s ease !important;
         box-sizing: border-box !important;
     }
-
     .nav-item .nav-link.submenu:hover,
     .nav-item .nav-link.submenu.active-submenu {
         background-color: rgba(255, 255, 255, 0.1) !important;
@@ -715,7 +689,6 @@ try {
     .mob-menu-btn {
         display: none;
     }
-
     .mob-menu-panel {
         display: none;
         position: absolute;
@@ -726,7 +699,6 @@ try {
         z-index: 99990;
         box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
     }
-
     .mob-menu-title {
         display: flex;
         justify-content: space-between;
@@ -740,21 +712,17 @@ try {
         border-left: 4px solid transparent;
         transition: all 0.3s ease;
     }
-
     .mob-menu-title i {
         transition: transform 0.3s ease;
     }
-
     .mob-menu-item.open>.mob-menu-title {
         color: #FBC710;
         background-color: rgba(255, 255, 255, 0.1);
         border-left: 4px solid #FBC710;
     }
-
     .mob-menu-item.open>.mob-menu-title i {
         transform: rotate(180deg);
     }
-
     .mob-submenu-list {
         display: none;
         list-style: none;
@@ -762,11 +730,9 @@ try {
         padding: 0;
         background-color: rgba(0, 0, 0, 0.15);
     }
-
     .mob-menu-item.open>.mob-submenu-list {
         display: block;
     }
-
     .mob-submenu {
         display: block;
         padding: 10px 16px 10px 32px;
@@ -778,23 +744,19 @@ try {
         border-bottom: 1px solid rgba(255, 255, 255, 0.1);
         border-left: 4px solid transparent;
     }
-
     .mob-submenu:hover,
     .mob-submenu.active-submenu {
         color: #FBC710;
         background-color: rgba(255, 255, 255, 0.1);
         border-left: 4px solid #FBC710;
     }
-
     .mob-sub-msg {
         padding: 10px 32px;
         color: #ffffff;
         font-size: 13px;
         opacity: 0.85;
     }
-
     @media (max-width: 1024px) {
-
         /* Row 1 : logo (left) + menu icon (right)  |  Row 2 : attendance, user, logout icon */
         .main-header.hdr-nav {
             flex-wrap: wrap !important;
@@ -802,20 +764,16 @@ try {
             padding: 6px 12px !important;
             row-gap: 6px;
         }
-
         .hdr-left {
             display: none !important;
         }
-
         .hdr-center {
             flex: 0 0 auto !important;
             justify-content: flex-start !important;
         }
-
         .hdr-center img {
             height: 50px !important;
         }
-
         .mob-menu-btn {
             display: flex;
             align-items: center;
@@ -830,7 +788,6 @@ try {
             cursor: pointer;
             box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
         }
-
         .hdr-right {
             flex: 0 0 100% !important;
             justify-content: space-between !important;
@@ -838,43 +795,34 @@ try {
             border-top: 1px solid #e5e7eb;
             padding-top: 6px;
         }
-
         .hdr-divider {
             display: none !important;
         }
-
         .hdr-logout {
             margin-left: 0 !important;
         }
-
         .hdr-logout-text {
             display: none !important;
         }
-
         /* Desktop menu + sidebar mobile la venam */
         .header-menu {
             display: none !important;
         }
-
         .sidebarr {
             display: none !important;
         }
-
         #page_loader {
             margin-left: 0 !important;
         }
-
         .mob-menu-panel.open {
             display: block;
         }
-
         /* Profile card mobile position */
         .premium-profile-card {
             top: 118px !important;
             right: 5vw !important;
             width: 90vw !important;
         }
-
         .premium-label {
             width: 105px;
         }
@@ -936,12 +884,10 @@ try {
         backdrop-filter: blur(3px);
         /* Modern blur effect */
     }
-
     .custom-alert-overlay.show-alert {
         opacity: 1;
         visibility: visible;
     }
-
     .custom-alert-box {
         background: #ffffff;
         padding: 30px 25px;
@@ -954,32 +900,27 @@ try {
         transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
     }
-
     .custom-alert-overlay.show-alert .custom-alert-box {
         transform: translateY(0);
     }
-
     .custom-alert-icon {
         font-size: 50px;
         color: #ef4444;
         margin-bottom: 15px;
         text-shadow: 0 4px 10px rgba(239, 68, 68, 0.3);
     }
-
     .custom-alert-title {
         font-size: 19px;
         font-weight: 700;
         color: #ed5d00;
         margin-bottom: 8px;
     }
-
     .custom-alert-text {
         font-size: 14px;
         color: #64748b;
         margin-bottom: 25px;
         line-height: 1.5;
     }
-
     .custom-alert-btn {
         background: #009EE3;
         color: white;
@@ -992,7 +933,6 @@ try {
         font-size: 14px;
         box-shadow: 0 4px 10px rgba(0, 158, 227, 0.3);
     }
-
     .custom-alert-btn:hover {
         background: #007bb5;
         box-shadow: 0 6px 15px rgba(0, 158, 227, 0.4);
@@ -1913,7 +1853,7 @@ try {
             }
         })
     }
-    function cert_report() {$.ajax({type: "POST", url: "qvision/Reports/cert_report/main.php", success: function (data) {$("#main_content").html(data);}});}
+    function cert_report() { $.ajax({ type: "POST", url: "qvision/Reports/cert_report/main.php", success: function (data) { $("#main_content").html(data); } }); }
     function reports() {
         $.ajax({
             type: "POST",
@@ -2868,21 +2808,21 @@ try {
             }
         });
     }
-    function distributor() {distributors();}
+    function distributor() { distributors(); }
     // Ticketing System
     // Collaborations (Business Process)
     // Conference and Workshops (Business Process)
     // Certifications (Business Process)
     // Laboratory Requirement (Business Process)
     // Laboratory Requirement Approvals (Approval Menu)
-    function lab_req_proc_indent() {$.ajax({type: "POST", url: "qvision/Approval/lab_req_approval/main.php", data: {stage: 'proc_indent'}, success: function (data) {$("#main_content").html(data);}});}
-    function lab_req_finance() {$.ajax({type: "POST", url: "qvision/Approval/lab_req_approval/main.php", data: {stage: 'finance'}, success: function (data) {$("#main_content").html(data);}});}
-    function lab_req_proc_status() {$.ajax({type: "POST", url: "qvision/Approval/lab_req_approval/main.php", data: {stage: 'proc_status'}, success: function (data) {$("#main_content").html(data);}});}
-    function lab_req_qc() {$.ajax({type: "POST", url: "qvision/Approval/lab_req_approval/main.php", data: {stage: 'qc'}, success: function (data) {$("#main_content").html(data);}});}
-    function lab_req_received() {$.ajax({type: "POST", url: "qvision/Approval/lab_req_approval/main.php", data: {stage: 'received'}, success: function (data) {$("#main_content").html(data);}});}
+    function lab_req_proc_indent() { $.ajax({ type: "POST", url: "qvision/Approval/lab_req_approval/main.php", data: { stage: 'proc_indent' }, success: function (data) { $("#main_content").html(data); } }); }
+    function lab_req_finance() { $.ajax({ type: "POST", url: "qvision/Approval/lab_req_approval/main.php", data: { stage: 'finance' }, success: function (data) { $("#main_content").html(data); } }); }
+    function lab_req_proc_status() { $.ajax({ type: "POST", url: "qvision/Approval/lab_req_approval/main.php", data: { stage: 'proc_status' }, success: function (data) { $("#main_content").html(data); } }); }
+    function lab_req_qc() { $.ajax({ type: "POST", url: "qvision/Approval/lab_req_approval/main.php", data: { stage: 'qc' }, success: function (data) { $("#main_content").html(data); } }); }
+    function lab_req_received() { $.ajax({ type: "POST", url: "qvision/Approval/lab_req_approval/main.php", data: { stage: 'received' }, success: function (data) { $("#main_content").html(data); } }); }
     // Lab Assets (Business Process)
-    function lab_assets_water() {$.ajax({type: "POST", url: "qvision/BusinessProcess/lab_assets_water/main.php", success: function (data) {$("#main_content").html(data);}});}
-    function lab_assets_climate() {$.ajax({type: "POST", url: "qvision/BusinessProcess/lab_assets_climate/main.php", success: function (data) {$("#main_content").html(data);}});}
+    function lab_assets_water() { $.ajax({ type: "POST", url: "qvision/BusinessProcess/lab_assets_water/main.php", success: function (data) { $("#main_content").html(data); } }); }
+    function lab_assets_climate() { $.ajax({ type: "POST", url: "qvision/BusinessProcess/lab_assets_climate/main.php", success: function (data) { $("#main_content").html(data); } }); }
     function laboratory_requirement() {
         $.ajax({
             type: "POST",
@@ -3228,32 +3168,29 @@ try {
             }
         })
     }
-
     function bespace_reports() {
         $.ajax({
             type: "POST",
             url: "qvision/reports/bespace/bespace_reportss.php",
-            success: function(data) {
+            success: function (data) {
                 $("#main_content").html(data);
             }
         })
     }
-
     function employee_contact_details() {
         $.ajax({
             type: "POST",
             url: "qvision/reports/bespace/contact_reports.php",
-            success: function(data) {
+            success: function (data) {
                 $("#main_content").html(data);
             }
         })
     }
-
     function bespace_contact_details() {
         $.ajax({
             type: "POST",
             url: "qvision/reports/bespace/bespace_contact_reports.php",
-            success: function(data) {
+            success: function (data) {
                 $("#main_content").html(data);
             }
         })
